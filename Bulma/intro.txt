@@ -1,0 +1,8 @@
+Teaching Style- Project Based
+
+Requirement: HTML, CSS, Javascript (Basic)
+
+Editor: VS Code (Atom, Notepad++)
+        Extension: Live Server
+
+Browser: Chrome, Firefox

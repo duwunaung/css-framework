@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Pet Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"></script>
+</head>
+<body>
+    <nav class="navbar has-shadow is-primary">
+        <div class="navbar-brand">
+            <a class="navbar-item is-size-4 has-text-weight-bold has-text-white">
+                <i class="fa-solid fa-paw"></i>
+                Awesome Pet Store
+            </a>
+            <a class="navbar-burger has-text-white" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </a>
+        </div>
+        <div class="navbar-menu" id="nav-links">
+            <div class="navbar-end">
+                <a class="navbar-item has-text-white">Home</a>
+                <a class="navbar-item has-text-white is-underlined">Products</a>
+                <a class="navbar-item has-text-white">Contact Us</a>
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button is-light">
+                            Shopping Cart (0)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>    
+
+    <div class="section">
+        <nav class="breadcrumb is-small has-succeeds-separator">
+            <ul>
+                <li>
+                    <a class="has-text-grey">Cat Food</a>
+                </li>
+                <li>
+                    <a class="has-text-grey">Dry Food</a>
+                </li>
+                <li class="is-active">
+                    <a class="has-text-grey is-underlined">Me-O Persian Kitten Cat Dry Food</a>
+                </li>
+            </ul>
+        </nav>
+    </div> 
+
+    <section class="section">
+        <div class="container">
+            <div class="columns is-vcentered is-multiline">
+                <div class="column is-hidden-desktop">
+                    <h1 class="title is-size-3-tablet is-size-4-mobile">Me-O Persian Kitten Cat Dry Food</h1>
+                    <h2 class="subtitle is-size-4-tablet is-size-5-mobile">8 sold in last 24 hours</h2>
+                </div>
+                <div class="column is-4-desktop is-12-tablet has-text-centered">
+                    <img src="assets/product.jpg" alt="">
+                </div>                
+                <div class="column is-8-desktop is-12-tablet">
+                    <h1 class="title is-size-1-desktop is-size-3-tablet is-size-4-mobile is-hidden-touch">Me-O Persian Kitten Cat Dry Food</h1>
+                    <h2 class="subtitle is-size-2-desktop is-size-4-tablet is-size-5-mobile is-hidden-touch">8 sold in last 24 hours</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo corporis ipsam error aliquid nulla voluptatum sed est commodi, quod sequi!
+                    </p>
+                    <div class="is-size-4">
+                        280,000 Ks
+                    </div>
+                    <form>
+                        <div class="field">
+                            <div class="control">
+                                <div class="select">
+                                    <select>
+                                        <option>1.6 Kg</option>
+                                        <option>7 Kg</option>
+                                        <option>20 Kg</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="button is-rounded is-primary has-text-white mt-5 is-medium">
+                            Add to Cart &nbsp;&nbsp;
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="columns is-multiline is-8">
+                <div class="column is-7-tablet" id="column-info"> 
+                    <div class="tabs is-boxed">
+                        <ul>
+                            <li class="is-active" data-target="product-details">
+                                <a>Product Details</a>
+                            </li>
+                            <li data-target="delivery-information">
+                                <a>Delivery Information</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="tab-contents">
+                        <div id="product-details">
+                            <h3 class="is-size-4 title">
+                                Product Details
+                            </h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed cupiditate adipisci perspiciatis doloremque quas ex dicta, expedita voluptates excepturi provident rerum, voluptas corporis omnis. Veniam nemo maxime fugiat quod inventore?
+                            </p>
+                        </div>
+                        <div id="delivery-information" class="is-hidden">
+                            <h3 class="is-size-4 title">
+                                Delivery Information
+                            </h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa cum in temporibus. Illum, cupiditate molestiae omnis maiores reprehenderit obcaecati quidem dolorem laboriosam aliquam non vitae quos ullam consequuntur tempore pariatur?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-4-tablet message is-info" id="msg-1">
+                    <div class="message-header">
+                        <p>
+                            Join MeO Newsletter
+                        </p>
+                        <button class="delete" aria-label="delete" id="msg-1-close"></button>
+                    </div>
+                    <div class="message-body">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste quae omnis quam cupiditate cumque magnam consequuntur facere molestias fuga doloribus.
+                        </p>
+                        <button class="button mt-5 is-small is-link" id="join-now">
+                            Join Now!
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section is-hidden-mobile">
+        <div class="container">
+            <h3 class="title has-text-centered">Related Products</h3>
+            <div class="columns is-centered">
+                <div class="column is-4-tablet is-3-desktop">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="assets/p1.jpg" alt="">
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                120,000 Ks
+                            </p>
+                            <p class="title is-5">
+                                MeO Adult Cat Food
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-footer-item has-text-grey">View</a>
+                            <a href="" class="card-footer-item has-text-grey">Wishlist&nbsp;&nbsp;<i class="fa fa-heart" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-4-tablet is-3-desktop">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="assets/p2.jpg" alt="">
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                120,000 Ks
+                            </p>
+                            <p class="title is-5">
+                                MeO Adult Cat Food
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-footer-item has-text-grey">View</a>
+                            <a href="" class="card-footer-item has-text-grey">Wishlist&nbsp;&nbsp;<i class="fa fa-heart" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-4-tablet is-3-desktop">
+                    <div class="card">
+                        <div class="card-image">
+                            <img src="assets/p3.jpg" alt="">
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                120,000 Ks
+                            </p>
+                            <p class="title is-5">
+                                MeO Adult Cat Food
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="" class="card-footer-item has-text-grey">View</a>
+                            <a href="" class="card-footer-item has-text-grey">Wishlist&nbsp;&nbsp;<i class="fa fa-heart" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="modal">
+        <div class="modal-background" id="modal-background"></div>
+        <div class="modal-content has-background-white py-5 px-5">
+            <div class="has-text-centered">
+                <h3 class="title">
+                    Join our Paw Family
+                </h3>
+            </div>
+            <form>
+                <div class="field">
+                    <label class="label">Name</label>
+                    <div class="control">
+                        <input type="text" placeholder="Enter your name." class="input">
+                    </div>
+                </div>
+                <div class="field">
+                    <label class="label">Email</label>
+                    <div class="control">
+                        <input type="email" placeholder="Enter your email." class="input">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <div class="control">
+                        <label class="checkbox">
+                            <input type="checkbox">
+                            I agree to the terms & conditions.
+                        </label>
+                    </div>
+                </div>
+
+                <div>
+                    <button class="button is-warning">
+                        Join Now!
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <p>
+                Copyright 2025 || Awesome Pet Store
+            </p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

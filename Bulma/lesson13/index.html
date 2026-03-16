@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Pet Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"></script>
+    <style>
+        .product-card {
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar has-shadow is-primary">
+        <div class="navbar-brand">
+            <a class="navbar-item is-size-4 has-text-weight-bold has-text-white">
+                <i class="fa-solid fa-paw"></i>
+                Awesome Pet Store
+            </a>
+            <a class="navbar-burger has-text-white" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </a>
+        </div>
+        <div class="navbar-menu" id="nav-links">
+            <div class="navbar-end">
+                <a href="index.html" class="navbar-item has-text-white is-underlined">Home</a>
+                <a href="product.html" class="navbar-item has-text-white">Products</a>
+                <a class="navbar-item has-text-white">Contact Us</a>
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button is-light">
+                            Shopping Cart (0)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>    
+
+    <section class="hero is-link is-medium">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <p class="title is-size-1">
+                    Nutrition Your Pet Will Love
+                </p>
+                <p class="subtitle mt-5 is-size-5">
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eos magnam blanditiis necessitatibus aliquam unde possimus quam voluptates veritatis maxime dignissimos.
+                </p>
+
+                <a href="product.html" class="button is-warning has-text-white is-medium is-rounded">
+                    Check Our Best Seller
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered has-text-primary">
+                Our Top-Rated Products
+            </h2>
+            <div class="columns is-multiline">
+                <div class="column is-one-third">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <img src="assets/product.jpg" alt="">
+                        </div>
+                        <div class="card-content">
+                            <p class="title is-4">
+                                Awesome Cat Food
+                            </p>
+                            <p class="subtitle is-6">
+                                For All Life Stage
+                            </p>
+                            <div class="content">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, repudiandae!
+                                <br><br>
+                                <a href="product.html" class="button is-primary is-fullwidth">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <img src="assets/product.jpg" alt="">
+                        </div>
+                        <div class="card-content">
+                            <p class="title is-4">
+                                Awesome Cat Food
+                            </p>
+                            <p class="subtitle is-6">
+                                For All Life Stage
+                            </p>
+                            <div class="content">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, repudiandae!
+                                <br><br>
+                                <a href="product.html" class="button is-primary is-fullwidth">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <img src="assets/product.jpg" alt="">
+                        </div>
+                        <div class="card-content">
+                            <p class="title is-4">
+                                Awesome Cat Food
+                            </p>
+                            <p class="subtitle is-6">
+                                For All Life Stage
+                            </p>
+                            <div class="content">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, repudiandae!
+                                <br><br>
+                                <a href="product.html" class="button is-primary is-fullwidth">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container has-text-centered">
+            <h2 class="title is-3 has-text-grey">
+                Why Choose Awesome Pet Food Store?
+            </h2>
+            <div class="level">
+                <div class="level-item">
+                    <div>
+                        <p class="heading">
+                            Price
+                        </p>
+                        <p class="title is-5 has-text-success">
+                            <i class="fa fa-usd" aria-hidden="true"></i>
+                            Lorem ipsum dolor, sit.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="level-item">
+                    <div>
+                        <p class="heading">
+                            Quality
+                        </p>
+                        <p class="title is-5 has-text-info">
+                            <i class="fa fa-check" aria-hidden="true"></i>
+                            Lorem ipsum dolor sit.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="level-item">
+                    <div>
+                        <p class="heading">
+                            Delivery
+                        </p>
+                        <p class="title is-5 has-text-warning">
+                            <i class="fa fa-bolt" aria-hidden="true"></i>
+                            Lorem ipsum dolor sit.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <a class="button is-link is-large is-rounded mt-4">
+                Learn More
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <div class="columns is-centered">
+                <div class="column is-one-quarter">
+                    <p class="has-text-weight-bold">
+                        Awesome Pet Store
+                    </p>
+                    <p>
+                        <a href="">About Us</a> <br>
+                        <a href="">Careers</a> <br>
+                        <a href="">FAQ</a>
+                    </p>
+                </div>
+                <div class="column is-one-quarter">
+                    <p class="has-text-weight-bold">
+                        Support
+                    </p>
+                    <p>
+                        <a href="">Shipping & Returns</a> <br>
+                        <a href="">Privacy Policies</a> <br>
+                        <a href="">Email Us</a> <br>
+                    </p>
+                </div>
+            </div>
+
+            <p class="mt-5">
+                <strong>
+                    Awesome Pet Store
+                </strong>
+                &copy; 2025. All rights reserved.
+            </p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+const burgerIcon = document.getElementById('burger');
+const navbarMenu = document.getElementById('nav-links');
+
+burgerIcon.addEventListener('click', () => {
+    navbarMenu.classList.toggle('is-active');
+    burgerIcon.classList.toggle('is-active');
+})
+
+const tabs = document.querySelectorAll('.tabs li');
+const contents = document.querySelectorAll('#tab-contents div');
+
+tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+        tabs.forEach(item => item.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        const target = tab.dataset.target;
+        contents.forEach(content => {
+            if(content.getAttribute('id') == target) {
+                content.classList.remove('is-hidden');
+            } else {
+                content.classList.add('is-hidden');
+            }
+        })
+    })
+})
